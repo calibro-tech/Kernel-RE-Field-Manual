@@ -1,7 +1,7 @@
-﻿# 03. аттерны ядра Windows в Ghidra
+﻿# 03. Паттерны ядра Windows в Ghidra
 
 ## 1. WPP Software Tracing
-онструкция вида: PTR_LOOP_... != &PTR_LOOP_... — стандартный макрос логирования DoTraceMessage (WPP_GLOBAL_Control). е является гонкой потоков.
+Конструкция вида: PTR_LOOP_... != &PTR_LOOP_... — стандартный макрос логирования DoTraceMessage (WPP_GLOBAL_Control). е является гонкой потоков.
 
 ## 2. Control Flow Guard (CFG)
 ызов вида: (*(code *)PTR__guard_dispatch_icall_...)(...) — проверка валидности целевого адреса косвенного вызова.
